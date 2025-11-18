@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Data
 public class PropertyRequestDto {
@@ -32,5 +33,10 @@ public class PropertyRequestDto {
     private Boolean furnished ;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
+    private Integer bedrooms;
+    private Integer bathrooms;
+    private Integer sqft;
+    private Double rating;
+    private List<String> images; // URLs returned from Cloudinary
 
 }

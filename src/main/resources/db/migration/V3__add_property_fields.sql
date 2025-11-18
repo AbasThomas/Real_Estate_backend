@@ -1,0 +1,6 @@
+ALTER TABLE properties
+ADD COLUMN bedrooms INT,
+ADD COLUMN bathrooms INT,
+ADD COLUMN sqft INT,
+ADD COLUMN rating DOUBLE PRECISION,
+ADD COLUMN images JSONB;
